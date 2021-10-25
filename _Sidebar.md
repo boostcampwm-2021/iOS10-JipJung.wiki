@@ -10,7 +10,20 @@
 
 
 ## 📚 우리의 기록들..
-### 데일리 스크럼
+<details>
+    <summary>데일리 스크럼</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+- week1
+- week2
+- week3
+- week4
+- week5
+- week6
+
+</details>
+
+
 ### 회의록
 ### 회고록
 ### 피어세션
