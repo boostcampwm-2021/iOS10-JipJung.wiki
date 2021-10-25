@@ -9,6 +9,9 @@
 - [Code Convention]()
 
 
+## 🔥 TroubleShooting
+- [예) corner radius가 제대로 그려지지 않는 문제]()
+
 ## 📚 우리의 기록들..
 <details>
     <summary>데일리 스크럼</summary>
