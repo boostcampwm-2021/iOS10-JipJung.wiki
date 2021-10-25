@@ -46,7 +46,7 @@
     <summary>회고록</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-- [week1]()
+- [week1(예정)]()
 - week2
 - week3
 - week4
