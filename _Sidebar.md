@@ -24,7 +24,29 @@
 
 </details>
 
+<details>
+    <summary>회의록</summary>
 
-### 회의록
-### 회고록
-### 피어세션
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+- week1
+  - [Feature list 정리]()
+- week2
+- week3
+- week4
+- week5
+- week6
+
+</details>
+
+<details>
+    <summary>회고록</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+- [week1]()
+- week2
+- week3
+- week4
+- week5
+- week6
+
+</details>
