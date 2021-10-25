@@ -23,6 +23,6 @@
 # 🚀:rocket: 배포 관련 #이슈번호
 ```
 
-#### 참고하기
+### 참고하기
 - [Gitmoji Style Guide](https://gitmoji.dev)
 - [Udacity Style Guide](https://overcome-the-limits.tistory.com/entry/협업-협업을-위한-기본적인-git-커밋컨벤션-설정하기)
