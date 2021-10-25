@@ -2,7 +2,7 @@
 
 ## 👨‍🏫 팀 규칙
 
-- [Ground Rules]()
+- [Ground Rules](https://github.com/boostcampwm-2021/iOS10/wiki/Ground-Rules)
 - [Branch Strategy](https://github.com/boostcampwm-2021/iOS10/wiki/Git-Branch-Rule)
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10/wiki/Commit-Convention)
 - [PR Convention]()
