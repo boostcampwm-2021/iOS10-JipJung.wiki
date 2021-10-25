@@ -5,8 +5,8 @@
 - [Ground Rules](https://github.com/boostcampwm-2021/iOS10/wiki/Ground-Rules)
 - [Branch Strategy](https://github.com/boostcampwm-2021/iOS10/wiki/Git-Branch-Rule)
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10/wiki/Commit-Convention)
-- [PR Convention]()
-- [Code Convention]()
+- [PR Convention(예정)]()
+- [Code Convention(예정)]()
 
 
 ## 🔥 TroubleShooting
@@ -33,7 +33,7 @@
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - week1
   - [주제 선정하기](https://github.com/boostcampwm-2021/iOS10/wiki/Week1-day1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [Feature list 정리]()
+  - [Feature list 정리(예정)]()
 - week2
 - week3
 - week4
