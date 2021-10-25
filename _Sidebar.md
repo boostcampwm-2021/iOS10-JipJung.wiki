@@ -32,7 +32,7 @@
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - week1
-  - [주제 선정하기]()
+  - [주제 선정하기](https://github.com/boostcampwm-2021/iOS10/wiki/Week1-day1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [Feature list 정리]()
 - week2
 - week3
