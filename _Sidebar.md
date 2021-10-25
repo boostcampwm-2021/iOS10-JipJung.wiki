@@ -1,4 +1,4 @@
-# 🏠 [Home]()
+# 🏠 [Home](https://github.com/boostcampwm-2021/iOS10/wiki)
 
 ## 👨‍🏫 팀 규칙
 
