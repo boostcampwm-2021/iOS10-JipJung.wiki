@@ -32,6 +32,7 @@
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - week1
+  - [주제 선정하기]()
   - [Feature list 정리]()
 - week2
 - week3
