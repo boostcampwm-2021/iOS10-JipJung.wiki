@@ -5,10 +5,10 @@
 
 ## 👨‍🏫 팀 규칙
 
-- [Ground Rules](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/Ground-Rules)
-- [Branch Strategy](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/Git-Branch-Rule)
-- [Commit Convention](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/Commit-Convention)
-- [Code Convention](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/Code-Convention)
+- [Ground Rules](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Ground-Rules)
+- [Branch Strategy](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-Branch-Rule)
+- [Commit Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Commit-Convention)
+- [Code Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Code-Convention)
 - [PR Convention(예정)]()
 
 
