@@ -1,3 +1,10 @@
+## 👨🏻‍💻 참여자
+
+|  🕸 WEB  |  🕸 WEB  |  🕸 WEB  |  🍎 iOS  |  🍎 iOS  |
+| :------------: | :------------: | :------------: | :------------: |
+|  ![]()  |  ![]()  |  ![]()  |  ![]()  |
+|  `S031` [오현식]()  |  `S034` [윤상진]()  |  `S039` [이수현]()  |  `S055` [조기완]()  |
+
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
