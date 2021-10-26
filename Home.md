@@ -5,7 +5,7 @@
 | 🍎 iOS | 🍎 iOS | 🍎 iOS | 🍎 iOS |  
 | :------------: | :------------: | :------------: | :------------: |
 |  ![](https://media.giphy.com/media/szf5P2VvfOeShdnhOc/giphy.gif)  |  ![]()  |  ![]()  |  ![]()  |
-|  `S031` [오현식🎧](https://github.com/Kinaan-Oh)  |  `S034` [윤상진]()  |  `S039` [이수현]()  |  `S055` [조기완]()  |
+|  `S031` [오현식🎧](https://github.com/Kinaan-Oh)  |  `S034` [윤상진](https://github.com/alibreo3754)  |  `S039` [이수현](https://github.com/soohyeon0487)  |  `S055` [조기완](https://github.com/jogiking)  |
 
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
