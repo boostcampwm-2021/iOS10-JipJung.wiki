@@ -1,5 +1,5 @@
 # 🏠 [Home](https://github.com/boostcampwm-2021/iOS10/wiki)
-## 프로젝트
+## 📚 프로젝트
 - [기획서]()
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 
@@ -15,7 +15,7 @@
 ## 🔥 TroubleShooting
 - [예) corner radius가 제대로 그려지지 않는 문제]()
 
-## 📚 우리의 기록들..
+## 📆 우리의 기록들..
 <details>
     <summary>데일리 스크럼</summary>
 
