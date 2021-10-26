@@ -22,7 +22,6 @@
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - week1
   - [2021.10.26](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC---2021.10.25)
-  - [2021.10.26]
 - week2
 - week3
 - week4
