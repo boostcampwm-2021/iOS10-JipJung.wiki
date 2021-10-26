@@ -1,9 +1,9 @@
 #### GitLab Flow
- - Git Flow의 모든 기능들을 사용하기에는 프로젝트의 스케일에 걸맞지 않다고 판단함
- - Github Flow는 자주 배포되는 Saas 애플리케이션에 적절함
- - Gitlab Flow와 같이 production 브랜치를 이용하는 것이 버전 관리에 용이하다고 생각하여 해당 브랜치 전략을 선택함
- - GitLab Flow에서는 master 브랜치에 작업 사항들이 업데이트 되므로 project, issue, pr 연동이 편함
- - 참고) [Gitlab 공식 홈페이지](https://docs.gitlab.com/ee/topics/gitlab_flow.html#production-branch-with-gitlab-flow)
+ - git flow의 모든 기능들을 사용하기에는 프로젝트의 스케일에 걸맞지 않다고 판단함
+ - github flow는 자주 배포되는 Saas 애플리케이션에 적절함
+ - gitlab flow와 같이 production 브랜치를 이용하는 것이 버전 관리에 용이하다고 생각하여 해당 브랜치 전략을 선택함
+ - gitLab flow에서는 master 브랜치에 작업 사항들이 업데이트 되므로 project, issue, pr 연동이 편함
+ - 참고) [gitlab 공식 홈페이지](https://docs.gitlab.com/ee/topics/gitlab_flow.html#production-branch-with-gitlab-flow)
   ![](https://i.imgur.com/GIknY4O.png)
 
 ```
