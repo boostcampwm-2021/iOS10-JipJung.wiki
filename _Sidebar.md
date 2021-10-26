@@ -5,8 +5,8 @@
 - [Ground Rules](https://github.com/boostcampwm-2021/iOS10/wiki/Ground-Rules)
 - [Branch Strategy](https://github.com/boostcampwm-2021/iOS10/wiki/Git-Branch-Rule)
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10/wiki/Commit-Convention)
+- [Code Convention](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/Code-Convention)
 - [PR Convention(예정)]()
-- [Code Convention(예정)]()
 
 
 ## 🔥 TroubleShooting
