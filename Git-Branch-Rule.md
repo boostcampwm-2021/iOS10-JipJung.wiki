@@ -1,17 +1,22 @@
-### 🌲Git branch rule
+#### GitLab Flow
+ - Git Flow의 모든 기능들을 사용하기에는 프로젝트의 스케일에 걸맞지 않다고 판단함
+ - Github Flow는 자주 배포되는 Saas 애플리케이션에 적절함
+ - Gitlab Flow와 같이 production 브랜치를 이용하는 것이 버전 관리에 용이하다고 생각하여 해당 브랜치 전략을 선택함
+ - GitLab Flow에서는 master 브랜치에 작업 사항들이 업데이트 되므로 project, issue, pr 연동이 편함
+ - 참고) [Gitlab 공식 홈페이지](https://docs.gitlab.com/ee/topics/gitlab_flow.html#production-branch-with-gitlab-flow)
+  ![](https://i.imgur.com/GIknY4O.png)
 
-``` md
-master: 배포용 브랜치
-develop: 개발 브랜치
-작업을 시작할 때: 자신의 클래스 개발 브랜치에서 <클래스>-feature/기능명 으로 브랜치 생성
-ex) iOS-feature/기능명
-review를 위해 리뷰 브랜치를 생성한다.
-ex) fe-review
-이슈 단위로 개발한다.
-작업이 완료되었으면, 작업하던 브랜치에서 개발 브랜치(develop)로 Pull Request를 생성한다.
-머지를 완료했으면 기능(feature)브랜치는 github과 local git에 모두 삭제한다.
-BE는 Pull request 시 상대방은 assignee에 할당하고, 할당받은 사람은 해당 pull request를 확인 후, merge 한다.
-dev 브랜치로 merge 될 때, PR 메시지로 해당하는 issue를 닫아준다.
-예시: Resolve #1, Closed #1..
-default branch는 develop으로 설정한다.
+```
+master: pr merge 및 issue 관리용 브랜치
+staging: production에 배포하기 전, 통합 테스트를 수행하는 브랜치
+production: 배포용 브랜치
+
+새로운 기능을 작업 할 때: feature/taskID 으로 브랜치 생성
+새로운 기능 개발이 끝났을 때: feature/taskID 를 master에 merge하고 PR 메시지로 해당하는 task를 닫는다.
+
+master에서 버그가 발견되었을 때: bug/issueID로 브랜치 생성
+발견한 버그를 수정하였을 때: bug/issueID 를 master에 merge하고 PR 메시지로 해당하는 issue를 닫는다.
+ex: Resolve #1, Closed #1
+
+배포를 할 때: master에서 staging으로 merge 후, staging에서 통합테스트를 통화하면 production으로 merge
 ```
