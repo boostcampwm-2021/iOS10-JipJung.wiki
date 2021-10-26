@@ -1,6 +1,6 @@
 # 🏠 [Home](https://github.com/boostcampwm-2021/iOS10/wiki)
 ## 📚 프로젝트
-- [기획서]()
+- [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 
 ## 👨‍🏫 팀 규칙
