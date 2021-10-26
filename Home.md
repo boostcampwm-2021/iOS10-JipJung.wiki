@@ -2,7 +2,7 @@
 
 |    |    |    |    |
 | :------------: | :------------: | :------------: | :------------: |
-|  ![](https://drive.google.com/drive/folders/1iEDR6PSdA_v2qeD-oKwNAnt39OuC-8Zr)  |  ![]()  |  ![]()  |  ![]()  |
+|  ![](https://media.giphy.com/media/szf5P2VvfOeShdnhOc/giphy.gif)  |  ![]()  |  ![]()  |  ![]()  |
 |  `S031` [오현식]()  |  `S034` [윤상진]()  |  `S039` [이수현]()  |  `S055` [조기완]()  |
 
 ## 📚 프로젝트
