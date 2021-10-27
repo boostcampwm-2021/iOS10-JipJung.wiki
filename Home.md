@@ -10,7 +10,7 @@
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
-
+- [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung?node-id=0%3A1)
 ## 👨‍🏫 팀 규칙
 
 - [Ground Rules](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Ground-Rules)
@@ -18,10 +18,6 @@
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Commit-Convention)
 - [Code Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Code-Convention)
 - [PR Convention(예정)]()
-
-##  와이어 프레임
-
-[Figma](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung?node-id=0%3A1)
 
 ## 📌 데일리 스크럼
 > **매일 아침** 데일리 스크럼을 진행합니다. <br>
