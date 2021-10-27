@@ -52,7 +52,7 @@
     <summary>멘토링</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-- [week1]()
+- [week1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week1-멘토링)
 - week2
 - week3
 - week4
