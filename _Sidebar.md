@@ -37,7 +37,7 @@
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - week1
   - [2021.10.25](https://github.com/boostcampwm-2021/iOS10/wiki/Week1-day1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [2021.10.26](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/10-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [2021.10.26](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.10.26)
 
 - week2
 - week3
