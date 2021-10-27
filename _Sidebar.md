@@ -1,7 +1,9 @@
 # 🏠 [Home](https://github.com/boostcampwm-2021/iOS10/wiki)
+
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
+- [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung)
 
 ## 👨‍🏫 팀 규칙
 
@@ -10,7 +12,6 @@
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Commit-Convention)
 - [Code Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Code-Convention)
 - [PR Convention(예정)]()
-
 
 ## 🔥 TroubleShooting
 - [예) corner radius가 제대로 그려지지 않는 문제]()
