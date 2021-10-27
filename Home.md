@@ -4,7 +4,7 @@
 
 |  iOS |  iOS |  iOS |  iOS |  
 | :------------: | :------------: | :------------: | :------------: |
-|  ![](https://media.giphy.com/media/szf5P2VvfOeShdnhOc/giphy.gif)  |  ![]()  |  ![]()  |  ![]()  |
+|  ![](https://media.giphy.com/media/szf5P2VvfOeShdnhOc/giphy.gif)  |  ![]()  |  ![](https://user-images.githubusercontent.com/68768628/138987287-3f3afb65-2219-4e7f-a66d-62facb620776.gif)  | ![]()  |
 |  `S031` [오현식🎧](https://github.com/Kinaan-Oh)  |  `S034` [윤상진](https://github.com/alibreo3754)  |  `S039` [이수현](https://github.com/soohyeon0487)  |  `S055` [조기완](https://github.com/jogiking)  |
 
 ## 📚 프로젝트
