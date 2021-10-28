@@ -42,6 +42,7 @@
   - [2021.10.25](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.10.25)
   - [2021.10.26](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.10.26)
   - [2021.10.27](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.10.27)
+  - [2021.10.28](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.10.28)
 - week2
 - week3
 - week4
