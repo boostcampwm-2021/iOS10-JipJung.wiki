@@ -2,6 +2,7 @@
 
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
+- [기능목록](https://docs.google.com/spreadsheets/d/1DEq9As34hxvCCTC6hnCwQT743rBg2sczWHDJUA9j3cs/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 - [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung)
 
