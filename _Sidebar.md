@@ -70,7 +70,7 @@
     <summary>주간 회고</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-- [week1]()
+- [week1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week1)
 - week2
 - week3
 - week4
@@ -83,11 +83,9 @@
     <summary>피어세션</summary>
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
-- [week1(예정)]()
 - week2
 - week3
 - week4
 - week5
-- week6
 
 </details>
