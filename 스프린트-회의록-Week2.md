@@ -97,3 +97,90 @@ PR, Issue, Project등의 깃허브의 추가 기능들을 적극적으로 활용
 - [] 필요 라이브러리 SPM 추가
   - Rxswift, SwiftLint, SnapKit, RealmSwift, Firebase 관련
   - swift lint 파일 추가
+
+
+## SPM에서 Cocoapod으로 변경
+ 이유: SwiftLint가 SPM에서 아직 제대로 지원되지 않고 있음. 추후 다른 라이브러리 추가할 때를 생각하여 안정적이라고 판단되는 cocoapod으로 사용하기로 함
+
+
+## 라이브러리 선택 관련
+
+ - CoreData, Realm
+   - 데이터베이스 관련 라이브러리를 써야하는가?
+     - 사용하는 이유: 음원 정보를 관리하기 위함
+   - CoreData vs Realm -> Realm
+   - <CoreData 장단점>
+   - 장점 : 데이터 모델 편집기 지원, 데이터 모델 버전 관리, 프레임워크의 마이그레이션 지원
+   - 단점 : 높은 러닝커브, Realm 보다 상대적으로 낮은 속도
+   
+   - <Realm 장단점>
+   - 장점 : 다양한 플랫폼 지원, 속도가 CoreData보다 훨씬 빠름, 높은 보안, 낮은 러닝커브, 스레드 간의 일관성(Core Data의 중요한 단점은 관리 개체 컨텍스트가 동기화되지 않을 수 있다)
+   - 단점 : 13MB 수준의 고용량
+ 
+   Realm 선택 이유: Realm의 러닝커브가 낮고 성능이 CoreData보다 뛰어남. 우리 프로젝트에 이러한 Realm의 장점이 필요하다고 판단하여 Realm을 사용하기로 함.
+
+## 깃 브랜치 전략
+기본적으로 main에 병합할 때는 merge를 이용하고, 개별 작업 브랜치에서 main에 변경사항이 있을 경우(ex: HotFix) fetch & rebase로 업데이트한다.
+
+## 프로젝트 기본 설정
+- 코드 베이스로 작성하기 위해 storyboard 파일 제거, Main Interface 공백으로 초기화
+  - SceneDelegate 파일 수정해서 기본 화면이 뜨게 설정함
+
+## 폴더 구조
+
+- 기능을 기준으로 폴더나누기
+https://github.com/kudoleh/iOS-Clean-Architecture-MVVM 
+- 화면 기준으로 폴더나누기
+https://blog.cleancoder.com/uncle-bob/2011/09/30/Screaming-Architecture.html
+https://github.com/iron-mental/americano
+
+<img width="800" src="https://user-images.githubusercontent.com/38206212/139652668-d7344aa2-c1c0-4959-84db-4e7abd1dfd5e.png">
+
+- Application
+  - AppDelegate
+  - SceneDelegate
+
+- UI
+  - Home
+    - main
+			-> viewController
+			-> viewModel
+			-> view
+    - Categories
+    - Focus(Infite, Default, Pomodoro, Breath)
+  - Explore
+    - main
+    - Search
+  - Me
+    - main
+    - Favorite Sound
+    - Favorite Maxim
+    - Setting
+  - Sound
+    - main
+  - Common
+  	- views
+    - extenstions
+      -> Uiview+Extension
+
+- Domain
+  - Usecase
+    - ex) ImageLoader
+    - 음악재생
+    - 음악 정보
+    - 명언 정보
+  - Entity
+  - Provider: Usecase 연결 Protocol
+
+- Data
+  - Repository
+  - Interface: Repository 연결 Protocol
+
+- Infra
+  - Network
+  - File
+  - InnorDB
+  - Plist
+
+- Router??
+	- 의존성 주입을 효율적으로 하기위해서 사용되나 ViewController에서 주입하는 구조를 잘 작성하면 현재는 필요하지 않은 기능이라 생각하여 필요시 추가할 예정
