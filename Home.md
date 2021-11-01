@@ -8,7 +8,7 @@
 |  `S031` [오현식🎧](https://github.com/Kinaan-Oh)  |  `S034` [윤상진💿](https://github.com/alibreo3754)  |  `S039` [이수현📢](https://github.com/soohyeon0487)  |  `S055` [조기완🔊](https://github.com/jogiking)  |
 
 ## 자기가 책임지고싶은 파트
-- 기완: Firebase, 애니메이션, RxSwift(미경험), 아키텍쳐
+- 기완: Firebase, 애니메이션, RxSwift(미경험), 아키텍쳐 <- 캐리어
 - 수현: Rxswift, 타이머
 - 상진: 애니메이션, 일관적인 아키텍쳐
 - 현식: 소리 재생(AVFoundation), 클린 아키텍처
