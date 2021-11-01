@@ -7,6 +7,12 @@
 |  <img width=240 src=https://media.giphy.com/media/szf5P2VvfOeShdnhOc/giphy.gif>  | <img width=240 src=https://user-images.githubusercontent.com/40790219/139001161-87c697a8-bb79-4feb-b0ef-514f3af25a82.jpeg> | <img width=240 src=https://user-images.githubusercontent.com/68768628/138987287-3f3afb65-2219-4e7f-a66d-62facb620776.gif>  | <img width=240 src=https://user-images.githubusercontent.com/38206212/139246077-5e48b153-3a0a-414a-ae6c-2bd4b76cde22.gif>  |
 |  `S031` [오현식🎧](https://github.com/Kinaan-Oh)  |  `S034` [윤상진💿](https://github.com/alibreo3754)  |  `S039` [이수현📢](https://github.com/soohyeon0487)  |  `S055` [조기완🔊](https://github.com/jogiking)  |
 
+## 자기가 책임지고싶은 파트(기능별)
+- 기완: Firebase, 애니메이션, RxSwift(미경험), 아키텍쳐
+- 수현: Rxswift, 타이머
+- 상진: 애니메이션, 일관적인 아키텍쳐
+- 현식: 소리 재생(AVFoundation), 클린 아키텍처
+
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
