@@ -9,7 +9,7 @@
 https://github.com/boostcampwm-2021/iOS10-JipJung/issues/templates/edit
 
 - commit (현식) 
-
+초기 제안본:
 ```
 ################
 # <타입> <제목> 의 형식으로 제목을 아래 공백줄에 작성
