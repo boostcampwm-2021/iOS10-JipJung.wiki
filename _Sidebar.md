@@ -9,6 +9,7 @@
 ## 👨‍🏫 팀 규칙
 
 - [Ground Rules](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Ground-Rules)
+- [Github](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [Branch Strategy](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-Branch-Rule)
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Commit-Convention)
 - [Code Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Code-Convention)
