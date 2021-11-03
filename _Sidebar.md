@@ -31,6 +31,7 @@
 - week2
   - [2021.11.01](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.01)
   - [2021.11.02](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.02)
+  - [2021.11.3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.03)
 - week3
 - week4
 - week5
@@ -51,7 +52,6 @@
 - week2
   - [2021.11.1 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/스프린트-회의록-Week2)
   - [2021.11.2](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/2021.11.2-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [2021.11.3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.03)
 - week3
 - week4
 - week5
