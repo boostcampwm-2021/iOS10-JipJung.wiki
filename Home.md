@@ -11,7 +11,7 @@
 - 기완: Firebase, 애니메이션, RxSwift(미경험), 아키텍쳐 <- 버스기사🚌
 - 수현: RxSwift, 타이머
 - 상진: 애니메이션, 일관적인 아키텍쳐
-- 현식: 소리 재생(AVFoundation), 클린 아키텍처
+- 현식: AVFoundation
 
 ## 📚 프로젝트
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
