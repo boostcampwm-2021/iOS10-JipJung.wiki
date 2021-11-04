@@ -16,7 +16,7 @@
 - [PR Convention(예정)]()
 
 ## 🔥 TroubleShooting
-- [예) corner radius가 제대로 그려지지 않는 문제]()
+- [Git 충돌오류 제거하기](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-%EC%B6%A9%EB%8F%8C-%EC%98%A4%EB%A5%98-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0.)
 
 ## 📆 우리의 기록들..
 <details>
