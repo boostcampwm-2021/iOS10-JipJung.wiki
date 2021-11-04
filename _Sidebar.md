@@ -5,6 +5,7 @@
 - [기능목록](https://docs.google.com/spreadsheets/d/1DEq9As34hxvCCTC6hnCwQT743rBg2sczWHDJUA9j3cs/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 - [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung)
+- [2주차 데모 발표](https://docs.google.com/presentation/d/199arImLJnwYWCX61kyIynLWWMLx7oSw3DZfZqACVQD0/edit#slide=id.p)
 
 ## 👨‍🏫 팀 규칙
 
