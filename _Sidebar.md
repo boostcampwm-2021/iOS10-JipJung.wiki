@@ -80,7 +80,7 @@
 
 <!-- summary 아래 한칸 공백 두고 내용 삽입 -->
 - [week1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week1)
-- week2
+- [week2](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week2)
 - week3
 - week4
 - week5
