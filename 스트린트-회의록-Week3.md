@@ -23,7 +23,26 @@
         - 애니메이션
 
 ## 사용자 시나리오(데모)
-- 
+- Home 화면 (1순위)
+  - 메인화면 음원 재생
+    - 메인 화면에서 배경을 눌러서 음원과 동영상을 재생
+    - 짧은 구간으로 넣어서 무한 반복
+  - 메인화면 집중모드 화면 전환
+    - 메인 화면 배경을 그대로 blur해서 사용
+    - 4가지 기본적인 기능
+- Explore 화면 (3순위)
+  - 사용자가 음원 목록을 확인할 수 있고 원하는 음원을 검색할 수 있다.
+- 음원 상세 화면 (2순위)
+  - 음원 정보 출력
+    - 내부 DB에서 정보를 가져와서 표시
+    - 배경(동영상)은 자동 loop 재생
+    - 음원은 특정 버튼 누르면 재생
+  
+## 구현 피드백
+### Focus - Home간의 화면 전환
+- Home화면의 BackGroundViewController와 ButtonActionViewController를 분리
+- ButtonActionViewController의 focus 버튼을 누르게 되면
+- BackGroundViewController의 위에 있는 ViewController를 FocusViewController로 교체하는 방식으로 진행
 
 ## task 정제
 - Home 화면에서 음원 재생과 동영상 재생을 하나의 task로 통합
