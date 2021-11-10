@@ -36,8 +36,8 @@
 | WEEK |  월  |  화  |  수  |  목  |  금  | 피어세션 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 1 | 10/25 | [10/26](https://github.com/boostcampwm-2021/iOS10-AnJeong/wiki/데일리-스크럼-2021.10.26) | [10/27](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.10.27) | [10/28](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.10.28) | [10/29](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.10.29) | 1주차 피어세션 |
-| 2 | [11/1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.01) | [11/2](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.02) | [11/3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.03) | [11/4](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.04) | 11/5 | 2주차 피어세션 |
-| 3 | [11/8](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.08) | [11/9](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.09) | [11/10]() | [11/11]() | [11/12]() | [3주차 피어세션]() |
+| 2 | [11/01](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.01) | [11/02](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.02) | [11/03](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-2021.11.03) | [11/04](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.04) | 11/05 | 2주차 피어세션 |
+| 3 | [11/08](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.08) | [11/09](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.09) | [11/10]() | [11/11]() | [11/12]() | [3주차 피어세션]() |
 | 4 | [11/15]() | [11/16]() | [11/17]() | [11/18]() | [11/19]() | [4주차 피어세션]() |
 | 5 | [11/22]() | [11/23]() | [11/24]() | [11/25]() | [11/26]() | [5주차 피어세션]() |
 | 6 | [11/29]() | [11/30]() | [12/1]() | [12/2]() | [12/3]() | [6주차 피어세션]() |
