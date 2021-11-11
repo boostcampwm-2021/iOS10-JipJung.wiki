@@ -17,6 +17,7 @@
 - [기획서](https://docs.google.com/presentation/d/15L4Umxc2vbF9__5oQ-MP3F2-sw-ZQWOMncZpirM5-eo/edit?usp=sharing)
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 - [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung?node-id=0%3A1)
+- [시퀀스 다이어그램](https://www.icloud.com/keynote/0Hf0HpOIiPO6E8CDp8gqygBOg#JipJung_Sequence_Diagram)
 - [2주차 데모 발표](https://docs.google.com/presentation/d/199arImLJnwYWCX61kyIynLWWMLx7oSw3DZfZqACVQD0/edit#slide=id.p)
 - [3주차 데모 발표](https://docs.google.com/presentation/d/1KPUSBrPGbcrzS4iUdhIub9O9wBzrGTXbmTWnDwf-yEA/edit?usp=sharing)
 
