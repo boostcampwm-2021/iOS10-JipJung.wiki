@@ -7,6 +7,7 @@
 - [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung)
 - [시퀀스 다이어그램](https://www.icloud.com/keynote/0Hf0HpOIiPO6E8CDp8gqygBOg#JipJung_Sequence_Diagram)
 - [2주차 데모 발표](https://docs.google.com/presentation/d/199arImLJnwYWCX61kyIynLWWMLx7oSw3DZfZqACVQD0/edit#slide=id.p)
+- [3주차 데모 발표](https://docs.google.com/presentation/d/1KPUSBrPGbcrzS4iUdhIub9O9wBzrGTXbmTWnDwf-yEA/edit?usp=sharing)
 
 ## 👨‍🏫 팀 규칙
 
