@@ -18,6 +18,8 @@
 - [백로그](https://docs.google.com/spreadsheets/d/1-YdWLFVLIjKRMjjxpVMr0Dh66t0EgXWuZUFqfouzCso/edit#gid=0)
 - [프로토타입 UI](https://www.figma.com/file/dqqTMi8QDNsmhvqTn29S23/JipJung?node-id=0%3A1)
 - [2주차 데모 발표](https://docs.google.com/presentation/d/199arImLJnwYWCX61kyIynLWWMLx7oSw3DZfZqACVQD0/edit#slide=id.p)
+- [3주차 데모 발표](https://docs.google.com/presentation/d/1KPUSBrPGbcrzS4iUdhIub9O9wBzrGTXbmTWnDwf-yEA/edit?usp=sharing)
+
 ## 👨‍🏫 팀 규칙
 
 - [Ground Rules](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Ground-Rules)
