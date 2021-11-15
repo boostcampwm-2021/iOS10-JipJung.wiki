@@ -13,7 +13,8 @@ Media": [
       "videoFileName": "N000.mp4", // 001.mp4
       "audioFileName": "N000.wav", // 001.wav
       //  wav: 5mb -> mp3 <= 1mb
-    },
+    }
+]
 ```
 
 >- All
