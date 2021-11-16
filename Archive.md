@@ -2,6 +2,7 @@
 | 등록 날짜  | 파일 이름 | 링크|
 |--|--|--|
 | 2021.11.16 | 소리영상파일_v1.1_압축버전 + 소리제거 | [다운로드](https://www.icloud.com/iclouddrive/0beFFUZqQaivG_cjSSGTvk2HA) |
+| 2021.11.16 | 부스트캠프 명언 목록 | [구글 드라이브 문서](https://docs.google.com/spreadsheets/d/1NILm5wDkc1HAlyuFq4wfc5gjVZrPLVQi1PLX70jakfg/edit?usp=sharing) |
 
 ## Configuration Files
 
