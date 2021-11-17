@@ -86,7 +86,7 @@
 - [week1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week1-멘토링)
 - [week2](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week2-멘토링)
 - [week3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week3-멘토링)
-- week4
+- [week4](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81)
 - week5
 - week6
 
