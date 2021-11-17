@@ -4,13 +4,14 @@
 | 2021.11.16 | Resource_20211116 | [다운로드](https://www.icloud.com/iclouddrive/0SbvzHo4mYvz5wcjMn9salPrg#Resource_20211116) |
 | 2021.11.16 | 부스트캠프 명언 목록 | [구글 드라이브 문서](https://docs.google.com/spreadsheets/d/1NILm5wDkc1HAlyuFq4wfc5gjVZrPLVQi1PLX70jakfg/edit?usp=sharing) |
 
+### 설정 방법
+1. Resource 디렉토리에 파일 압축 풀기
+
 ## Configuration Files
 
 | 등록 날짜  | 파일 이름 | 링크 |
 |--|--|--|
 | 2021.11.16 | GoogleService-Info.plist | [다운로드](https://drive.google.com/file/d/10YiOL_zV9nbO6MCEm7m52jlMTasoprMX/view?usp=sharing) | 
-
-
 
 ### 설정 방법
 1. GoogleService-Info.plist
