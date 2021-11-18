@@ -75,6 +75,7 @@
 - week4
   - [2021.11.15 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98%EB%A1%9D-Week4)
   - [2021.11.17](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.17)
+  - [2021.11.18](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/2021.10.26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - week5
 - week6
 
