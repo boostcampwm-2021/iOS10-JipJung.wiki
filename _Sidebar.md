@@ -69,15 +69,16 @@
   - [2021.11.03](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.03)
   - [2021.11.04](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.04)
 - week3
-  - [2021.11.08 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/스트린트-회의록-Week3)
+  - [2021.11.08 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/스프린트-회의록-Week3)
   - [2021.11.09](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.09)
   - [2021.11.11](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.11)
-  - [2021.11.12](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-2021.11.12)
+  - [2021.11.12](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.12)
 - week4
-  - [2021.11.15 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%ED%9A%8C%EC%9D%98%EB%A1%9D-Week4)
+  - [2021.11.15 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/스프린트-회의록-Week4)
   - [2021.11.17](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.17)
   - [2021.11.18](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/회의록-2021.11.18)
 - week5
+  - [2021.11.22 스프린트 회의](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/스프린트-회의록-Week5)
 - week6
 
 </details>
@@ -89,7 +90,7 @@
 - [week1](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week1-멘토링)
 - [week2](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week2-멘토링)
 - [week3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week3-멘토링)
-- [week4](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week4-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [week4](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Week4-멘토링)
 - week5
 - week6
 
