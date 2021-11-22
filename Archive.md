@@ -3,6 +3,7 @@
 |--|--|--|
 | 2021.11.16 | 부스트캠프 명언 목록 | [구글 드라이브 문서](https://docs.google.com/spreadsheets/d/1NILm5wDkc1HAlyuFq4wfc5gjVZrPLVQi1PLX70jakfg/edit?usp=sharing) |
 | 2021.11.18 | 이미지/비디오/음원 v1.3 | [구글 드라이브 문서](https://drive.google.com/file/d/19F4hI9hmd6UmCCcEeyR027TkChl7W_dE/view?usp=sharing) |
+| 2021.11.22 | 앱 아이콘(1024px) | [jipjung_icon_1024px.jpeg.zip](https://github.com/jogiking/GitTest/files/7581423/jipjung_icon_1024px.jpeg.zip) |
 
 
 ## Resource
