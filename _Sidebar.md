@@ -17,8 +17,6 @@
 - [Github Utilize](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 - [Branch Strategy](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-Branch-Rule)
 - [Commit Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Commit-Convention)
-- [Code Convention](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Code-Convention)
-- [PR Convention(예정)]()
 
 ## 🔥 TroubleShooting
 - [Git 충돌오류 제거하기](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-%EC%B6%A9%EB%8F%8C-%EC%98%A4%EB%A5%98-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0)
