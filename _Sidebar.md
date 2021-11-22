@@ -49,6 +49,7 @@
   - [2021.11.17](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.17)
   - [2021.11.18](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.18)
 - week5
+  - [2021.11.22](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.22)
 - week6
 
 </details>
