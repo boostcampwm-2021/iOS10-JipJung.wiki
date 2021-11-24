@@ -11,6 +11,7 @@
 |--|--|--|
 | 2021.11.16 | Resource_20211116 | [다운로드](https://www.icloud.com/iclouddrive/0SbvzHo4mYvz5wcjMn9salPrg#Resource_20211116) |
 | 2021.11.18 | Resource_20211118 | [다운로드](https://www.icloud.com/iclouddrive/0xgQNjydqkL_rV1SyFMyBPxZw#Resource_20211118) |
+| 2021.11.24 | breath.WAV | [다운로드](https://drive.google.com/file/d/1mcqWhsygfS48EI35fu62dxO7NZFb7HeD/view?usp=sharing) |
 
 ### 설정 방법
 1. Resource 디렉토리에 파일 압축 풀기
