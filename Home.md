@@ -42,7 +42,7 @@
 | 3 | [11/08](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.08) | [11/09](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.09) | [11/10](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.10) | [11/11](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.11) | 11/12 |
 | 4 | [11/15](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.15) | [11/16](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.16) | [11/17](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.17) | [11/18](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.18) | 11/19 | 
 | 5 | [11/22](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.22) | [11/23](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.23) | [11/24](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.24) | [11/25](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.25) | 11/26 | 
-| 6 | [11/29](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.29) | [11/30]() | [12/1]() | [12/2]() | [12/3]() | 
+| 6 | [11/29](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.29) | [11/30](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/데일리-스크럼-2021.11.30) | [12/1]() | [12/2]() | [12/3]() | 
 
 ## 📋 회의록
 > 작업중 논의할 주제가 있거나 의견 충돌이 발생할 경우 회의를 진행합니다.<br>
