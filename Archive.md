@@ -13,6 +13,7 @@
 | 2021.11.24 | breath.WAV | [다운로드](https://drive.google.com/file/d/1mcqWhsygfS48EI35fu62dxO7NZFb7HeD/view?usp=sharing) |
 | 2021.11.24 | Resource_20211124 | [다운로드](https://drive.google.com/file/d/15R7noTKPUsGCycxEcYtkSbkXqq-zbyWu/view?usp=sharing) |
 | 2021.11.25 | Resource_20211125 | [다운로드](https://drive.google.com/file/d/1lYN24w5sE3zHuMjPpQVUErt4rlmCvWMe/view?usp=sharing) |
+| 2021.11.30 | Resource_20211130 | [다운로드](https://drive.google.com/file/d/1eDz4K7Ag42mX3nE0J6LgOWeEvTeVoxHy/view?usp=sharing) |
 
 ### 설정 방법
 1. Resource 디렉토리에 파일 압축 풀기
