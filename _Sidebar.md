@@ -20,6 +20,7 @@
 
 ## 🔥 TroubleShooting
 - [Git 충돌오류 제거하기](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/Git-%EC%B6%A9%EB%8F%8C-%EC%98%A4%EB%A5%98-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0)
+- [화면전환 구현하기](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%99%94%EB%A9%B4%EC%A0%84%ED%99%98-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 
 ## 📆 우리의 기록들..
 <details>
