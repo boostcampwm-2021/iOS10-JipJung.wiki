@@ -117,7 +117,7 @@
 - [week3](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week3)
 - [week4](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week4)
 - [week5](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week5)
-- [week6](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/%EC%B5%9C%EC%A2%85-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
+- [week6](https://github.com/boostcampwm-2021/iOS10-JipJung/wiki/주간-회고-Week6)
 
 </details>
 
