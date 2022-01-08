@@ -22,7 +22,7 @@
 
 | 등록 날짜  | 파일 이름 | 링크 |
 |--|--|--|
-| 2021.11.16 | GoogleService-Info.plist | [다운로드](https://drive.google.com/file/d/10YiOL_zV9nbO6MCEm7m52jlMTasoprMX/view?usp=sharing) | 
+| 2021.11.16 | GoogleService-Info.plist | ~~[다운로드](https://drive.google.com/file/d/10YiOL_zV9nbO6MCEm7m52jlMTasoprMX/view?usp=sharing)~~ 필요시 이메일로 | 
 
 ### 설정 방법
 1. GoogleService-Info.plist
